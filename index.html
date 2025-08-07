@@ -14,17 +14,49 @@
 </head>
 
 <body>
-    <header>
-
+    <header class="container-xxl">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">BRAND</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Yard</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Garden</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Dropdown 
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Lorem page</a></li>
+                                <li><a class="dropdown-item" href="#">Ipsum page</a></li>
+                                <li><a class="dropdown-item" href="#">Dolor page</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
     </header>
 
     <main>
-        <div class="container-xl">
-            <div class="row">
+        <div class="container-lg">
+            <div class="row g-3 mt-4">
                 <div class="col">
-                    <h1>Lorem ipsum dolor sit amet</h1>
-                    <div class="fake-image"></div>
-                    <p>
+                    <h1 class="text-center p-3 my-3">Lorem ipsum dolor sit amet</h1>
+                    <div class="fake-image img-fluid p-5 my-3">
+                        <p class="text-center">image</p>
+                    </div>
+                    <p class="py-3">
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt 
                         ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco 
                         laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in 
@@ -33,22 +65,22 @@
                     </p>
                 </div>
             </div>
-            <div class="row justify-content-evenly">
-              <div class="col p-3 h-100 text-opacity-75">
+            <div class="row justify-content-evenly gx-4 my-4">
+              <div class="col p-4 h-100 text-opacity-75">
                     <p class="fw-bold">
                         "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor 
                         incididunt ut labore et dolore magna aliqua."
                     </p>
                     <p class="text-end fst-italic">- Lorem</p>
                 </div>
-                <div class="col p-3 h-100 text-opacity-75">
+                <div class="col p-4 h-100 text-opacity-75">
                     <p class="fw-bold">
                         "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip 
                         ex ea commodo consequat."
                     </p>
                     <p class="text-end fst-italic">- Ipsum</p>
                 </div>
-                <div class="col p-3 h-100 text-opacity-75">
+                <div class="col p-4 h-100 text-opacity-75">
                     <p class="fw-bold">
                         "Duis aute irure dolor in reprehenderit in voluptate velit 
                         esse cillum dolore eu fugiat nulla pariatur."
@@ -56,39 +88,80 @@
                     <p class="text-end fst-italic h-100">- Dolor</p>
                 </div>
             </div>
-            <div class="row">
-                <div class="col">
-                    <div class="fake-image"></div>
+            <div class="row overflow-hidden align-items-center">
+                <div class="col p-3">
+                    <div class="fake-image img-fluid">
+                        <p class="text-center">image</p>
+                    </div>
                 </div>
-                <div class="col">
-
-                </div>
-            </div>
-            <div class="row">
-                <div class="col">
-
-                </div>
-                <div class="col">
-                    <div class="fake-image"></div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col">
-                    <div class="fake-image"></div>
-                </div>
-                <div class="col">
-
+                <div class="col p-3">
+                    <h2>lorem ipsum dolor sit amet</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt 
+                        ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+                        nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit 
+                        esse cillum dolore eu fugiat nulla pariatur. 
+                    </p>
                 </div>
             </div>
-            <div class="row">
+            <div class="row overflow-hidden align-items-center">
+                <div class="col p-3">
+                    <h2>consectetur adipiscing elit</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt 
+                        ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+                        nisi ut aliquip ex ea commodo consequat. 
+                    </p>
+                </div>
+                <div class="col p-3">
+                    <div class="fake-image img-fluid">
+                        <p class="text-center">image</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row overflow-hidden align-items-center">
+                <div class="col p-3">
+                    <div class="fake-image img-fluid">
+                        <p class="text-center">image</p>
+                    </div>
+                </div>
+                <div class="col p-3">
+                    <h2>sed do eiusmod tempor</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt 
+                        ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+                        nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit 
+                        esse cillum dolore eu fugiat nulla pariatur. 
+                    </p>
+                </div>
+            </div>
+            <div class="row my-4">
                 <div class="col">
-                    
+                    <div class="card mw-75" >
+                        <div class="card-body">
+                            <h5 class="card-title">Title</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet</p>
+                            <p class="text-center"><a href="#" class="card-link">empty link</a></p>
+                        </div>
+                    </div>
                 </div>
                 <div class="col">
-
+                    <div class="card" >
+                        <div class="card-body">
+                            <h5 class="card-title">Title</h5>
+                            <p class="card-text">Consectetur adipiscing elit</p>
+                            <p class="text-center"><a href="#" class="card-link">empty link</a></p>
+                        </div>
+                    </div>
                 </div>
                 <div class="col">
-
+                    <div class="card" >
+                        <div class="card-body">
+                            <h5 class="card-title">Title</h5>
+                            <p class="card-text">Sed do eiusmod tempor incididunt</p>
+                            <p class="text-center"><a href="#" class="card-link">empty link</a></p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
